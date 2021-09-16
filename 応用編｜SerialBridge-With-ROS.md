@@ -25,7 +25,7 @@ submoduleとして利用します
     * CMakeを用いる場合は、CMakeLists.txtに以下のコードを追加
     ```cmake
     target_link_libraries(YOUR_PROJECT_NAME ${CMAKE_SOURCE_DIR}/SerialBridge/bin/libSerialBridge.a)
-    target_include_source(YOUR_PROJECT_NAME KEYWORD ${CMAKE_SOURCE_DIR}/SerialBridge/bin/libSerialBridge.a)
+    target_include_directories(YOUR_PROJECT_NAME KEYWORD ${CMAKE_SOURCE_DIR}/SerialBridge/bin/libSerialBridge.a)
     ```  
     KEYWORDにはPUBLIC/PRIVATE/INTERFACEが入る。  
     ターゲットのみが必要とするのならPRIVATE,ターゲットおよびターゲットに依存するターゲットが必要とする場合はPUBLIC,ターゲットに依存するターゲットが必要とする場合はINTERFACEを使う。
